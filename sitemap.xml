@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://YOUR-USERNAME.github.io/kashmir-winter-holidays-homework/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://YOUR-USERNAME.github.io/kashmir-winter-holidays-homework/assets/og-image.png</image:loc>
+      <image:title>Kashmir winter holidays: the burden of excessive homework on students</image:title>
+      <image:caption>Illustration of a student overwhelmed by holiday projects beside a checklist of balanced winter holiday tasks.</image:caption>
+    </image:image>
+  </url>
+</urlset>
